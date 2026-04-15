@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DG Instalações | Ar Condicionado, Elétrica e Câmeras - Novo Hamburgo</title>
+    <meta name="description" content="Instalação de Ar Condicionado, Elétrica e Câmeras de Segurança em Novo Hamburgo e região. Acabamento perfeito e preço justo.">
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+   
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+       
+        body { 
+            font-family: 'Inter', system-ui, sans-serif; 
+        }
+        .logo-font { 
+            font-family: 'Space Grotesk', sans-serif; 
+        }
+       
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.88), rgba(0,0,0,0.85)),
+                              url('https://images.unsplash.com/photo-1600585154340-be6161a56a9c?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            line-height: 1.1;
+        }
+
+        @media (max-width: 640px) {
+            .section-title {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="bg-black border-b border-zinc-800 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 py-5 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <div class="flex items-center gap-4">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-black rounded-2xl flex items-center justify-center border border-zinc-700 overflow-hidden flex-shrink-0">
+                    <img src="https://i.imgur.com/hpHQ9bG.png" 
+                         alt="DG Instalações Logo" 
+                         class="w-12 h-12 md:w-14 md:h-14 object-contain">
+                </div>
+                <div class="hidden sm:block">
+                    <h1 class="logo-font text-2xl md:text-3xl font-bold tracking-tighter text-white">DG INSTALAÇÕES</h1>
+                </div>
+            </div>
+
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex items-center gap-8 text-base font-medium">
+                <a href="#arcondicionado" class="hover:text-sky-400 transition">Ar Condicionado</a>
+                <a href="#eletrica" class="hover:text-sky-400 transition">Elétrica</a>
+                <a href="#cameras" class="hover:text-sky-400 transition">Câmeras</a>
+                <a href="#contato" class="hover:text-sky-400 transition">Contato</a>
+            </div>
+
+            <!-- Botão WhatsApp Desktop -->
+            <a href="https://wa.me/+5551989048025" target="_blank"
+               class="hidden md:flex items-center gap-2 bg-green-600 hover:bg-green-500 px-6 py-3 rounded-full font-medium transition">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>WhatsApp</span>
+            </a>
+
+            <!-- Menu Mobile Button -->
+            <button id="menuBtn" class="md:hidden text-4xl text-white">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobileMenu" class="hidden md:hidden bg-zinc-950 border-t border-zinc-800">
+            <div class="flex flex-col px-6 py-8 text-lg font-medium">
+                <a href="#arcondicionado" class="py-5 border-b border-zinc-800">Ar Condicionado ❄️</a>
+                <a href="#eletrica" class="py-5 border-b border-zinc-800">Elétrica em Geral ⚡️</a>
+                <a href="#cameras" class="py-5 border-b border-zinc-800">Câmeras de Segurança 📹</a>
+                <a href="#contato" class="py-5">Contato</a>
+                
+                <div class="mt-8">
+                    <a href="https://wa.me/+5551989048025" target="_blank"
+                       class="block bg-green-600 text-center py-5 rounded-3xl font-semibold text-xl flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-3xl"></i>
+                        Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold leading-tight mb-6 logo-font tracking-tighter">
+                AR CONDICIONADO<br>COM EXCELÊNCIA
+            </h2>
+            <p class="text-xl sm:text-2xl text-gray-300 mb-12 max-w-2xl mx-auto">
+                Venda • Instalação Profissional • Higienização e Manutenção
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+                <a href="#arcondicionado" 
+                   class="bg-white text-black px-10 py-6 rounded-3xl font-semibold text-lg hover:bg-gray-100 transition">
+                    Ver Serviços
+                </a>
+                <a href="https://wa.me/+5551989048025" target="_blank"
+                   class="border-2 border-white px-10 py-6 rounded-3xl font-semibold text-lg flex items-center justify-center gap-3 hover:bg-white hover:text-black transition">
+                    <i class="fa-brands fa-whatsapp text-3xl"></i>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AR CONDICIONADO -->
+    <section id="arcondicionado" class="py-20 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-4">Ar Condicionado ❄️</h2>
+            <p class="text-center text-gray-400 text-lg mb-12">Venda • Instalação • Higienização e Manutenção</p>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <img src="https://i.imgur.com/itJtvo7.png" alt="Venda" class="w-full h-56 sm:h-64 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-2xl font-semibold mb-3">Venda</h3>
+                        <p class="text-gray-400">Equipamentos novos das melhores marcas com garantia de fábrica.</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <img src="https://i.imgur.com/uAupnFc.png" alt="Instalação" class="w-full h-56 sm:h-64 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-2xl font-semibold mb-3">Instalação</h3>
+                        <p class="text-gray-400">Instalação profissional, segura e com acabamento perfeito usando canaletas.</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <img src="https://i.imgur.com/w9ocORK.png" alt="Higienização" class="w-full h-56 sm:h-64 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-2xl font-semibold mb-3">Higienização e Manutenção</h3>
+                        <p class="text-gray-400">Limpeza profunda, troca de filtros e manutenção preventiva/corretiva.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ELÉTRICA -->
+    <section id="eletrica" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-12">Elétrica em Geral ⚡️</h2>
+            <div class="max-w-4xl mx-auto bg-zinc-900 rounded-3xl p-8 sm:p-12">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&q=80" 
+                     alt="Elétrica" class="w-full rounded-2xl mb-10">
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-5 text-base sm:text-lg text-gray-300">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Instalações elétricas residenciais e comerciais</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Montagem e reforma de quadros elétricos</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Pontos de energia e iluminação LED</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-400 mt-1"></i> Reparos e diagnósticos elétricos</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÂMERAS -->
+    <section id="cameras" class="py-20 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-12">Câmeras de Segurança 🔌</h2>
+            <div class="max-w-4xl mx-auto bg-zinc-900 rounded-3xl p-8 sm:p-12">
+                <img src="https://i.imgur.com/zmVg529.png" alt="Câmeras" class="w-full rounded-2xl mb-10">
+                <p class="text-lg sm:text-xl text-gray-300 text-center leading-relaxed">
+                    Instalação completa de sistema CFTV com câmeras HD/4K, visão noturna, 
+                    gravação e monitoramento em tempo real pelo celular.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-20 bg-black">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold mb-6">Entre em Contato</h2>
+            <p class="text-xl text-gray-300 mb-10">Atendimento rápido e profissional em Novo Hamburgo e região</p>
+            
+            <a href="https://wa.me/+5551989048025" target="_blank"
+               class="inline-flex items-center gap-5 bg-green-600 hover:bg-green-500 px-12 sm:px-16 py-8 sm:py-9 rounded-3xl text-2xl font-semibold transition mx-auto">
+                <i class="fa-brands fa-whatsapp text-6xl"></i>
+                <div class="text-left">
+                    (51) 98904-8025<br>
+                    <span class="text-base sm:text-lg">Clique para falar agora no WhatsApp</span>
+                </div>
+            </a>
+            
+            <div class="mt-14 text-gray-400">
+                <p class="font-medium">Novo Hamburgo - RS</p>
+                <p class="mt-2">Atendemos também: São Leopoldo, Sapiranga, Campo Bom, Estância Velha, Dois Irmãos, Ivoti e toda a região do Vale do Sinos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 py-12 text-center text-sm text-gray-500">
+        <p>© 2026 DG Instalações • Todos os direitos reservados</p>
+        <p class="mt-2">Novo Hamburgo e Região do Vale do Sinos - RS</p>
+        <p class="mt-6">
+            Instagram: 
+            <a href="https://www.instagram.com/dg__instalacoes/" target="_blank" 
+               class="text-white hover:underline">@dg__instalacoes</a>
+        </p>
+    </footer>
+
+    <script>
+        // Menu Mobile
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        });
+    </script>
+</body>
+</html>
